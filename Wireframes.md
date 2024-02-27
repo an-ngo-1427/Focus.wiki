@@ -1,1 +1,1 @@
-![Screenshot 2024-02-27 at 12 37 02 PM](https://github.com/an-ngo-1427/Focus/assets/145801942/3240debf-5c04-4add-94aa-a00ddbdf4513)
+![Screenshot 2024-02-27 at 12 37 02 PM](https://github.com/an-ngo-1427/Focus/assets/145801942/3240debf-5c04-4add-94aa-a00ddbdf4513)![Screenshot 2024-02-27 at 12 41 34 PM](https://github.com/an-ngo-1427/Focus/assets/145801942/9ecaad51-3f1b-4170-baab-2f1140873b5d)![Screenshot 2024-02-27 at 12 42 56 PM](https://github.com/an-ngo-1427/Focus/assets/145801942/a4e7a64a-fbf6-4ff0-9ac6-3db6d2fd6a55)
