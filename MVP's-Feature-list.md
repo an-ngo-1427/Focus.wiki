@@ -6,5 +6,5 @@
 # 3 Award
 * Users can receive and view the awards given to them based on task progress.
 * Users can gift each other award points.
-#4 Notes
+# 4 Notes
 * Users can view, create,edit, and delete notes
